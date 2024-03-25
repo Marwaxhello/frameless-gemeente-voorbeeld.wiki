@@ -1,3 +1,6 @@
 Welcome to the frameless-gemeente-voorbeeld wiki!
 
 * [Analyseren](https://github.com/Marwaxhello/frameless-gemeente-voorbeeld/wiki/1.-Analyseren)
+* [Ontwerpen](https://github.com/Marwaxhello/frameless-gemeente-voorbeeld/wiki/2.-Ontwerpen)
+*
+*
