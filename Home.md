@@ -4,4 +4,4 @@ Welcome to the frameless-gemeente-voorbeeld wiki!
 * [Ontwerpen](https://github.com/Marwaxhello/frameless-gemeente-voorbeeld/wiki/2.-Ontwerpen)
 * [Bouwen](https://github.com/Marwaxhello/frameless-gemeente-voorbeeld/wiki/3.-Bouwen)
 * [Integreren](https://github.com/Marwaxhello/frameless-gemeente-voorbeeld/wiki/4.-Integreren)
-* 
+* [Testen](https://github.com/Marwaxhello/frameless-gemeente-voorbeeld/wiki/5.-Testen)
