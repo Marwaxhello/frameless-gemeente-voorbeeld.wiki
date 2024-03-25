@@ -1,4 +1,5 @@
-Welcome to the frameless-gemeente-voorbeeld wiki!
+![Frameless Logo](https://avatars.githubusercontent.com/u/5824445?s=200&v=4)
+
 
 * [Analyseren](https://github.com/Marwaxhello/frameless-gemeente-voorbeeld/wiki/1.-Analyseren)
 * [Ontwerpen](https://github.com/Marwaxhello/frameless-gemeente-voorbeeld/wiki/2.-Ontwerpen)
@@ -6,4 +7,3 @@ Welcome to the frameless-gemeente-voorbeeld wiki!
 * [Integreren](https://github.com/Marwaxhello/frameless-gemeente-voorbeeld/wiki/4.-Integreren)
 * [Testen](https://github.com/Marwaxhello/frameless-gemeente-voorbeeld/wiki/5.-Testen)
 
-![Frameless Logo](https://avatars.githubusercontent.com/u/5824445?s=200&v=4)
