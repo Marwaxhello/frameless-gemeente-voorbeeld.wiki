@@ -1,6 +1,6 @@
 ### Mijn Omgeving adding Side Nav
 
-``` HTML
+```html
 import {
   Article,
   BreadcrumbNavLink,
