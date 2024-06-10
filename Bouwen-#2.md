@@ -4,7 +4,16 @@
 
 #### SideNav Deploy ERR
 
+Bij mijn omgeving bleef de deployment falen, en dit gebeurde net nadat ik de sidenav had gepusht, realiseerde ik me later. Eerst kreeg ik een pnpm-versie-error die ik dacht op te lossen door het te installeren, maar het probleem bleef hetzelfde. Daarna kreeg ik een foutmelding over een ongedefinieerd document, maar ik kon nergens een dergelijk document vinden. Mijn collega's konden het ook niet vinden en vermoedden dat het waarschijnlijk verband hield met de sidenav die ik had geïmporteerd uit de Den Haag-repo. Toen ging Robbert de sidenav in de Den Haag-repo controleren.
+
+<img width="500" alt="Screenshot 2024-06-10 at 11 14 22" src="https://github.com/Marwaxhello/frameless-gemeente-voorbeeld/assets/112861555/ef71c0e5-b94f-4ea7-808b-2065f754efc9">
+
+Hier heb ik wijzigingen aangebracht en een [pullrequest](https://github.com/nl-design-system/denhaag/pull/1525/files) ingediend bij Den Haag. Deze wijzigingen werden goedgekeurd en mijn foutmelding was opgelost.
+
 ##### Issue in slack gedeeld
+
+<img width="500" alt="Screenshot 2024-06-10 at 11 08 33" src="https://github.com/Marwaxhello/frameless-gemeente-voorbeeld/assets/112861555/4480caab-83e1-4aaa-bc68-9a6e1f1c263a">
+
 
 ```js
 import {
